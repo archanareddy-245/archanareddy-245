@@ -1,2 +1,6 @@
-# Archana-Bandlapalli
-Hi, I'm Archana 👋🎓 B.Tech AIML Student🌱 Currently learning Python, Git &amp; GitHub🤖 Interested in Artificial Intelligence &amp; Machine Learning💻 Goal: Become an AI/ML EngineerSkills:• Python• Java (Basic)• Git &amp; GitHub• AI/ML (Learning)Thanks for visiting my profile!
+Hi, I'm Archana Bandlapalli
+🎓 B.Tech (AI & ML) Student
+🌱 Currently learning Python, Git & GitHub
+🤖 Interested in Artificial Intelligence & Machine Learning
+🎯 Goal: AI/ML Engineer
+💡 Open to learning and collaboration
